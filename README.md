@@ -14,7 +14,7 @@ Here are the setup details for my laptops.
 Tools and configurations across my machines.
 
 - [Visual Studio Code](tools/vscode.md)
-- [Tools/Web](tools/web)
+- [Tools/Web](tools/web.md)
 
 ## Usernames
 
