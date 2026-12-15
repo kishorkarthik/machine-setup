@@ -37,6 +37,10 @@ Workspace root: `~/projects` (WSL2) — the primary workspace for GitHub reposit
 
 Windows-native development projects: `C:\Projects\`.
 
+## .exe
+
+- Install [microsoft/PowerToys](https://github.com/microsoft/PowerToys) from GitHub.
+
 ## HP Victus 15, 20 Sept 2025
 
 [HP Victus](https://www.amazon.in/HP-i5-13420H-Windows-Office24-fa2196TX/dp/B0G2R8YYXZ/) running Windows 11 Home.
