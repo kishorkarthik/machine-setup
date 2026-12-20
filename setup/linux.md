@@ -42,6 +42,7 @@ sudo apt install -y git                              # Git - Version control
 sudo apt install -y gh                               # GitHub CLI - Interact with GitHub from the terminal
 
 curl -LsSf https://astral.sh/uv/install.sh | sh      # uv - Python package and project manager
+uv tool install ruff                                 # ruff - Python linter, import sorter, and formatter
 
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash # NVM - Node.js version manager
 nvm install 26.13.1                                  # Node.js - JavaScript runtime (includes npm 11.20.0)
