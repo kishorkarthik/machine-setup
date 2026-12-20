@@ -14,4 +14,5 @@ code --install-extension openai.chatgpt
 code --install-extension openai.codex-audio
 code --install-extension ritwickdey.liveserver
 code --install-extension yzhang.markdown-all-in-one
+code --install-extension charliermarsh.ruff
 ```
