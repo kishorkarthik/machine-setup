@@ -44,8 +44,16 @@ sudo apt install -y gh                               # GitHub CLI - Interact wit
 curl -LsSf https://astral.sh/uv/install.sh | sh      # uv - Python package and project manager
 uv tool install ruff                                 # ruff - Python linter, import sorter, and formatter
 
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash # NVM - Node.js version manager
-nvm install 26.13.1                                  # Node.js - JavaScript runtime (includes npm 11.20.0)
+# curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash # NVM - Node.js version manager
+# nvm install 26.13.1                                  # Node.js - JavaScript runtime (includes npm 11.20.0)
+
+curl https://mise.run | sh                           # mise - Tool version manager
+echo 'eval "$(~/.local/bin/mise activate bash)"' >> ~/.bashrc
+exec bash
+
+mkdir -p ~/.config/mise
+ln -s ~/projects/machine-setup/dotfiles/mise.toml ~/.config/mise/config.toml
+mise use -g node@26.13.1 
 
 # AI coding assistants
 npm install -g @anthropic-ai/claude-code             # Claude Code
